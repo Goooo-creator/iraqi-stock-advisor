@@ -1,0 +1,85 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "رينج لايت",
+      "category": "إلكترونيات وإكسسوارات",
+      "price_range": "5,000 - 15,000 د.ع",
+      "stock": 1,
+      "image": "https://via.placeholder.com/300x300?text=رينج+لايت"
+    },
+    {
+      "id": 2,
+      "name": "فونديشن (كريم أساس)",
+      "category": "عناية وتجميل",
+      "price_range": "5,000 - 10,000 د.ع",
+      "stock": 1,
+      "image": "https://via.placeholder.com/300x300?text=فونديشن"
+    },
+    {
+      "id": 3,
+      "name": "كريم مرطب يدين جاردينيا باليوريا وفيتامين E",
+      "category": "عناية وتجميل",
+      "price_range": "3,000 - 7,000 د.ع",
+      "stock": 1,
+      "image": "https://via.placeholder.com/300x300?text=كريم+مرطب"
+    },
+    {
+      "id": 4,
+      "name": "غسول كويشيفان لعلاج حب الشباب وحكة الجسم",
+      "category": "عناية وتجميل",
+      "price_range": "3,000 - 5,000 د.ع",
+      "stock": 1,
+      "image": "https://via.placeholder.com/300x300?text=غسول"
+    },
+    {
+      "id": 5,
+      "name": "منظم باب الكاونتر",
+      "category": "المنزل والمطبخ",
+      "price_range": "1,000 - 3,000 د.ع",
+      "stock": 1,
+      "image": "https://via.placeholder.com/300x300?text=منظم+باب"
+    },
+    {
+      "id": 6,
+      "name": "مفرش ادراج وارفف للمطبخ",
+      "category": "المنزل والمطبخ",
+      "price_range": "3,000 - 5,000 د.ع",
+      "stock": 4,
+      "image": "https://via.placeholder.com/300x300?text=مفرش"
+    },
+    {
+      "id": 7,
+      "name": "سبيكر بلوتوث ميني ذكي / سبيكر رحلات",
+      "category": "إلكترونيات وإكسسوارات",
+      "price_range": "7,000 - 15,000 د.ع",
+      "stock": 1,
+      "image": "https://via.placeholder.com/300x300?text=سبيكر"
+    },
+    {
+      "id": 8,
+      "name": "شفقة بناتي / شبابي ستايل قوطي",
+      "category": "أزياء وإكسسوارات",
+      "price_range": "6,000 - 12,000 د.ع",
+      "stock": 1,
+      "image": "https://via.placeholder.com/300x300?text=شفقة"
+    },
+    {
+      "id": 9,
+      "name": "سيت منشفة كبيرة مع خاولي صغير",
+      "category": "المنزل والمطبخ",
+      "price_range": "12,000 - 25,000 د.ع",
+      "stock": 2,
+      "notes": "كومبو ممتاز",
+      "image": "https://via.placeholder.com/300x300?text=منشفة"
+    },
+    {
+      "id": 10,
+      "name": "لوحة جدارية خام",
+      "category": "متفرقات وديكور",
+      "price_range": "9,000 - 20,000 د.ع",
+      "stock": 1,
+      "image": "https://via.placeholder.com/300x300?text=لوحة"
+    }
+  ]
+}
